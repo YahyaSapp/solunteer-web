@@ -1,0 +1,31 @@
+# --- Zero-Leak: Internal Agent, Working & Archive Files ---
+AGENTS.md
+CLAUDE.md
+.cursorrules
+.cursor/
+.gemini/
+.agents/
+HANDOVER_*.md
+**/HANDOVER_*.md
+Arsip/
+archive/
+
+# --- Secrets & Environment Files (NEVER COMMIT) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# --- Local Deploy, Editor & OS Junk ---
+.netlify/
+.vercel/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*
