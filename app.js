@@ -72,7 +72,7 @@
     go(state.signedIn ? (state.profileDone ? route : 'profile') : 'login');
   }
 
-  const brand = () => `<a class="brand" href="#/" aria-label="Solunteer Beranda"><span class="brand-mark" aria-hidden="true"><span class="brand-initial">S</span></span>Solunteer</a>`;
+  const brand = () => `<a class="brand" href="#/" aria-label="Solunteer Beranda"><img class="brand-mark" src="assets/solunteer-icon.svg" alt="" width="38" height="38">Solunteer</a>`;
   const btn = (label, command, klass = 'primary', attrs = '') => `<button class="button ${klass}" ${command ? `data-action="${command}"` : ''} ${attrs}>${label}</button>`;
   const actionLink = (label, href, klass = 'quiet') => `<a class="button ${klass}" href="${href}" target="_blank" rel="noopener noreferrer">${label} ${icon('external')}</a>`;
 
